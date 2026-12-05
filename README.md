@@ -89,7 +89,6 @@ python app.py
 ## Authors
 
 - Khushi Sharma — 23BCE0164
-- Vihan Wadhawan — 23BCE0023
 
 Course: Natural Language Processing
 
